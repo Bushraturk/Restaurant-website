@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Website</title>
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- javascript file link -->
+ <script src="main.js" defer></script>
+
+
+<!-- navbar icon for respone -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- css file link -->
+  <link rel="stylesheet" href="style.css">
+
+
+  <!-- Font Awesome CDN -->
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+    <!-- navbar -->
+   <nav class="navbar navbar-expand-lg ">
+    <div class="container">
+
+      <!-- Logo / Brand -->
+      <a class="navbar-brand" href="#">
+        🍴 Zaiqa Spot
+      </a>
+
+      <!-- Toggler for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item">
+            <a href="#login-section" class="btn-nav ms-lg-3">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar End -->
+
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Welcome to Zaiqa Spot</h1>
+      <h4 class="mb-3" style="color:#ffd700;">Taste the Tradition</h4>
+      <p>Experience authentic flavors and a warm ambiance that bring people together.  
+         Every dish is crafted with love, passion, and the freshest ingredients.</p>
+      <a href="#menu" class="btn btn-menu">Explore Menu</a>
+    </div>
+  </section>
+
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <h2>Our Delicious Menu</h2>
+
+      <!-- Starters -->
+      <div class="menu-category">
+        <h3>Starters</h3>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 mx-auto">
+            <div class="card menu-card">
+               <img src="https://media.istockphoto.com/id/1401610129/photo/crispy-fried-vietnamese-shrimp-and-crap-rice-paper-spring-rolls.jpg?s=1024x1024&w=is&k=20&c=T4C-XUuhh8lCJCrbuYs60aF7qYpT910o4msadpRLQg4=" class="card-img-top" alt="Spring Rolls">
+
+
+
+              <div class="menu-card-body">
+                <h5>Vegetable Spring Rolls</h5>
+                <p>Crispy rolls stuffed with fresh veggies & served with chili sauce.</p>
+                <div class="price">$6.99</div>
+                <a href="#" class="btn btn-order">Order Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 mx-auto">
+            <div class="card menu-card">
+              <img src="./public/soup.avif" class="card-img-top" alt="Soup">
+              <div class="menu-card-body">
+                <h5>Hot & Sour Soup</h5>
+                <p>Spicy, tangy soup with mushrooms, tofu, and a touch of soy.</p>
+                <div class="price">$5.49</div>
+                <a href="#" class="btn btn-order">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Course -->
+      <div class="menu-category">
+        <h3>Main Course</h3>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 mx-auto">
+            <div class="card menu-card">
+              <img src="https://plus.unsplash.com/premium_photo-1661419883163-bb4df1c10109?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687" alt="Butter Chicken">
+              <div class="menu-card-body">
+                <h5>Butter Chicken</h5>
+                <p>Tender chicken simmered in creamy tomato gravy with rich spices.</p>
+                <div class="price">$12.99</div>
+                <a href="#" class="btn btn-order">Order Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 mx-auto">
+            <div class="card menu-card">
+              <img src="https://media.istockphoto.com/id/1077980738/photo/green-peas-or-matar-paneer-curry-recipe-served-in-a-bowl-selective-focus.jpg?s=1024x1024&w=is&k=20&c=huM_B1l5YiWjteWhL8jZvGUpSAHfVIYi4wIsXaKhIpQ=" alt="Paneer Curry">
+              <div class="menu-card-body">
+                <h5>Paneer Masala</h5>
+                <p>Soft cottage cheese cubes cooked in flavorful spicy curry.</p>
+                <div class="price">$10.49</div>
+                <a href="#" class="btn btn-order">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-category">
+        <h3>Desserts</h3>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 mx-auto">
+            <div class="card menu-card">
+              <img src="https://plus.unsplash.com/premium_photo-1723867233123-76f9c3e357ee?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=967" alt="Chocolate Cake">
+              <div class="menu-card-body">
+                <h5>Chocolate Lava Cake</h5>
+                <p>Rich chocolate cake with a gooey molten center. Pure indulgence!</p>
+                <div class="price">$7.49</div>
+                <a href="#" class="btn btn-order">Order Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 mx-auto">
+            <div class="card menu-card">
+              <img src="https://images.unsplash.com/photo-1562037408-d1b741ccd19b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Ice Cream">
+              <div class="menu-card-body">
+                <h5>Vanilla Ice Cream</h5>
+                <p>Creamy vanilla scoop topped with chocolate drizzle & nuts.</p>
+                <div class="price">$4.99</div>
+                <a href="#" class="btn btn-order">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Login Section -->
+  <section class="login-section" id="login-section">
+    <div class="login-box">
+      <h2>Staff Login</h2>
+      <form id="loginForm">
+        <div class="mb-3">
+          <input type="text" class="form-control" id="username" placeholder="Enter Username" required>
+        </div>
+        <div class="mb-3">
+          <input type="password" class="form-control" id="password" placeholder="Enter Password" required>
+        </div>
+        <button type="submit" class="btn btn-login">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Dashboard Section -->
+  <section class="dashboard" id="dashboard">
+    <div class="container">
+      <h3>Welcome, <span id="staffName"></span> 👋</h3>
+
+      <div class="table-responsive">
+        <table class="table table-bordered text-center align-middle">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Table No.</th>
+              <th>Item</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="orderTableBody">
+            <!-- Orders will be loaded dynamically -->
+          </tbody>
+        </table>
+      </div>
+
+      <button class="logout-btn" id="logoutBtn">Logout</button>
+    </div>
+  </section>
+
+  <!-- ===== Footer Section Start ===== -->
+<footer class="footer text-light mt-5">
+  <div class="container py-5">
+    <div class="row gy-4">
+
+      <!-- Column 1: Restaurant Info -->
+      <div class="col-md-4">
+        <h5 class="footer-title">🍴 Zaiqa Spot</h5>
+        <p>Serving love, flavor, and freshness since 1995.  
+        Come enjoy our authentic dishes made with passion and care.</p>
+        <p class="mt-3"><strong>Address:</strong><br>123 Food Street, Karachi, Pakistan</p>
+        <p><strong>Phone:</strong> +92 300 1234567</p>
+        <p><strong>Email:</strong> info@zaiqaspot.com</p>
+      </div>
+
+      <!-- Column 2: Opening Hours -->
+      <div class="col-md-4">
+        <h5 class="footer-title">⏰ Opening Hours</h5>
+        <ul class="list-unstyled mt-3">
+          <li>Mon – Fri: 11:00 AM – 11:00 PM</li>
+          <li>Saturday: 12:00 PM – 12:00 AM</li>
+          <li>Sunday: 12:00 PM – 10:00 PM</li>
+        </ul>
+
+        <h6 class="mt-4 footer-title">📧 Subscribe for Updates</h6>
+        <form class="subscribe-form mt-2">
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Enter your email" required>
+            <button class="btn btn-subscribe" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+
+      
+
+
+      <!-- Column 3: Social Links -->
+    <div class="col-md-4 text-center text-md-start">
+  <h5 class="footer-title">🌐 Follow Us</h5>
+  <p class="mt-3">Stay connected for latest offers and updates.</p>
+  <div class="social-icons mt-3">
+    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+
+      
+
+
+    </div>
+  </div>
+
+  <div class="footer-bottom text-center py-3">
+    <p class="m-0">© 2025 Achi Restaurant | Designed with ❤️ by Bushra Turk</p>
+  </div>
+</footer>
+
+  <!-- ===== Footer Section End ===== -->
+
+</body>
+</html> 
